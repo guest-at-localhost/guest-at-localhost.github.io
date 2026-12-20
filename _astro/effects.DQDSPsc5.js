@@ -1,0 +1,1 @@
+import{n as e}from"./storage.xqP0QJhR.js";var t=`localhost:effects`;function n(){return document.documentElement.dataset.effects===`on`}function r(n){document.documentElement.dataset.effects=n?`on`:`off`,e(`effects`,n?`on`:`off`),document.dispatchEvent(new Event(t))}function i(e){document.addEventListener(t,e)}export{i as n,r,n as t};

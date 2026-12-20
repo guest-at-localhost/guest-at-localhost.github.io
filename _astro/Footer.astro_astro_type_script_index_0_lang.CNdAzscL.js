@@ -1,0 +1,1 @@
+import{r as e,t}from"./effects.DQDSPsc5.js";var n=document.querySelector(`#effects-toggle`),r=()=>{n.textContent=t()?`Turn animations off`:`Turn animations on`};n.addEventListener(`click`,()=>{e(!t()),r()}),r(),n.hidden=!1;

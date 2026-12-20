@@ -1,0 +1,1 @@
+import{n as e}from"./storage.xqP0QJhR.js";var t=document.documentElement;if(t.dataset.boot===`on`){let n=()=>{delete t.dataset.boot,e(`booted`,!0),clearTimeout(r),document.removeEventListener(`keydown`,n)},r=setTimeout(n,1200);document.addEventListener(`keydown`,n),document.querySelector(`#boot`).addEventListener(`click`,n)}

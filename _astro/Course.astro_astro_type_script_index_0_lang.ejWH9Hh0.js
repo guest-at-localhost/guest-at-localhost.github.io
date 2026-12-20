@@ -1,0 +1,1 @@
+import{a as e,n as t}from"./progress.C7FsMyDr.js";var n=()=>{document.querySelectorAll(`.course`).forEach(n=>{let r=[...n.querySelectorAll(`li`)],i=r.filter(e=>{let n=t(e.dataset.lesson);return e.classList.toggle(`done`,n),e.querySelector(`.passed`).hidden=!n,n}).length;i&&e(n,i,r.length,`quizzes passed`)})};n(),document.addEventListener(`quiz-saved`,n);
